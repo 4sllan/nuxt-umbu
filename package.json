@@ -59,10 +59,12 @@
     "test": "vitest run --reporter=verbose --silent=false",
     "test:watch": "vitest watch --reporter=verbose --silent=false",
     "test:debug": "vitest --inspect-brk --reporter=verbose --silent=false",
+    "bench": "vitest bench --run --config vitest.bench.config.ts",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
   "devDependencies": {
+    "@codspeed/vitest-plugin": "^6.1.1",
     "@nuxt/eslint-config": "^1.12.1",
     "@nuxt/module-builder": "^1.0.2",
     "@nuxt/schema": "4.4.8",
