@@ -27,7 +27,7 @@ It provides a secure and SSR-compatible authentication layer with built-in suppo
 
 ## Benchmarks
 
-Performance benchmarks live in `bench/` and use Vitest bench. They cover the Passport server routes (session check, login, refresh, logout) and the token helpers. Run them with:
+Performance benchmarks live in `bench/` and use Vitest bench. They cover the Passport server routes (session check, login, refresh, logout), the token helpers, and the Sanctum client flow (plugin start, login, logout, route middleware, `$autx` requests). Run them with:
 
 ```bash
 pnpm bench
