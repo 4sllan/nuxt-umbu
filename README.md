@@ -3,6 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/nuxt-umbu/latest.svg?style=flat-square&colorA=18181B&colorB=28CF8D)](https://www.npmjs.com/package/nuxt-umbu)
 [![npm downloads](https://img.shields.io/npm/dt/nuxt-umbu.svg?style=flat-square&colorA=18181B&colorB=28CF8D)](https://npmx.dev/package/nuxt-umbu)
 [![Documentation](https://img.shields.io/badge/docs-Nuxt%20Umbu-28CF8D?style=flat-square&colorA=18181B)](https://4sllan.github.io/nuxt-umbu/)
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/4sllan/nuxt-umbu?utm_source=badge)
 
 Nuxt Umbu is an authentication module for **Nuxt** designed to work seamlessly with **Laravel Sanctum** and **Laravel Passport**.
 
@@ -23,3 +24,13 @@ It provides a secure and SSR-compatible authentication layer with built-in suppo
 - 🪝 Extensible for future authentication providers
 
 ---
+
+## Benchmarks
+
+Performance benchmarks live in `bench/` and use Vitest bench. They cover the Passport server routes (session check, login, refresh, logout) and the token helpers. Run them with:
+
+```bash
+pnpm bench
+```
+
+[CodSpeed](https://app.codspeed.io/4sllan/nuxt-umbu) runs them on every pull request and on `main`, and reports performance changes on the pull request.
